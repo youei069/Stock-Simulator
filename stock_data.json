@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-06 17:45:16",
+  "updated_at": "2026-12-07 00:02:21",
   "stocks": {
     "7203.T": {
       "name": "トヨタ自動車",
       "price": 3474.0,
       "change": 51.0,
       "change_percent": 1.49,
-      "high": 3478.0,
-      "low": 3390.0
+      "high": 3474.0,
+      "low": 3474.0
     },
     "6758.T": {
       "name": "ソニーグループ",
       "price": 4247.0,
       "change": -88.0,
       "change_percent": -2.03,
-      "high": 4298.0,
-      "low": 4176.0
+      "high": 4247.0,
+      "low": 4247.0
     },
     "8306.T": {
       "name": "三菱UFJフィナンシャルG",
       "price": 3271.0,
       "change": -89.0,
       "change_percent": -2.65,
-      "high": 3348.0,
-      "low": 3263.0
+      "high": 3271.0,
+      "low": 3271.0
     },
     "7974.T": {
       "name": "任天堂",
       "price": 8641.0,
       "change": 116.0,
       "change_percent": 1.36,
-      "high": 8765.0,
-      "low": 8403.0
+      "high": 8641.0,
+      "low": 8641.0
     },
     "9984.T": {
       "name": "ソフトバンクG",
       "price": 3169.0,
       "change": -263.0,
       "change_percent": -7.66,
-      "high": 3925.0,
-      "low": 3058.0
+      "high": 3169.0,
+      "low": 3169.0
     },
     "8035.T": {
       "name": "東京エレクトロン",
       "price": 8536.0,
       "change": -683.0,
       "change_percent": -7.41,
-      "high": 9333.0,
-      "low": 8396.0
+      "high": 8536.0,
+      "low": 8536.0
     },
     "6857.T": {
       "name": "アドバンテスト",
       "price": 27950.0,
       "change": -1935.0,
       "change_percent": -6.47,
-      "high": 31320.0,
-      "low": 27575.0
+      "high": 27950.0,
+      "low": 27950.0
     },
     "9983.T": {
       "name": "ファーストリテイリング",
       "price": 78890.0,
       "change": 240.0,
       "change_percent": 0.31,
-      "high": 79800.0,
-      "low": 77710.0
+      "high": 78890.0,
+      "low": 78890.0
     },
     "6501.T": {
       "name": "日立製作所",
       "price": 5682.0,
       "change": -119.0,
       "change_percent": -2.05,
-      "high": 5813.0,
-      "low": 5652.0
+      "high": 5682.0,
+      "low": 5682.0
     },
     "7011.T": {
       "name": "三菱重工業",
       "price": 3037.0,
       "change": -67.0,
       "change_percent": -2.16,
-      "high": 3176.0,
-      "low": 3020.0
+      "high": 3037.0,
+      "low": 3037.0
     },
     "AAPL": {
       "name": "アップル",
