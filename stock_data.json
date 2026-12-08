@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 08:05:57",
+  "updated_at": "2026-12-08 20:46:47",
   "stocks": {
     "7203.T": {
       "name": "トヨタ自動車",
@@ -83,43 +83,43 @@
     },
     "AAPL": {
       "name": "アップル",
-      "price": 349.46,
-      "change": 4.01,
-      "change_percent": 1.16,
-      "high": 352.16,
-      "low": 345.33
+      "price": 352.87,
+      "change": 4.02,
+      "change_percent": 1.15,
+      "high": 353.83,
+      "low": 348.16
     },
     "NVDA": {
       "name": "エヌビディア",
-      "price": 130.87,
-      "change": -3.12,
-      "change_percent": -2.33,
-      "high": 132.46,
-      "low": 126.54
+      "price": 130.04,
+      "change": -0.08,
+      "change_percent": -0.06,
+      "high": 132.93,
+      "low": 128.75
     },
     "MSFT": {
       "name": "マイクロソフト",
-      "price": 458.57,
-      "change": 10.49,
-      "change_percent": 2.34,
-      "high": 460.17,
-      "low": 450.52
+      "price": 476.64,
+      "change": 17.11,
+      "change_percent": 3.72,
+      "high": 477.7,
+      "low": 460.69
     },
     "AMZN": {
       "name": "アマゾン",
-      "price": 255.26,
-      "change": 2.69,
-      "change_percent": 1.07,
-      "high": 257.85,
-      "low": 254.15
+      "price": 259.43,
+      "change": 4.45,
+      "change_percent": 1.75,
+      "high": 261.56,
+      "low": 255.66
     },
     "TSLA": {
       "name": "テスラ",
-      "price": 368.12,
-      "change": -38.18,
-      "change_percent": -9.4,
-      "high": 371.6,
-      "low": 357.7
+      "price": 364.69,
+      "change": -1.16,
+      "change_percent": -0.32,
+      "high": 366.24,
+      "low": 351.94
     }
   }
 }
