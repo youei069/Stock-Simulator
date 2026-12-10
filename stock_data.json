@@ -1,125 +1,125 @@
 {
-  "updated_at": "2026-12-09 19:20:21",
+  "updated_at": "2026-12-10 08:31:30",
   "stocks": {
     "7203.T": {
       "name": "トヨタ自動車",
-      "price": 3368.0,
-      "change": -50.0,
-      "change_percent": -1.46,
-      "high": 3415.0,
-      "low": 3346.0
+      "price": 3373.0,
+      "change": 0.0,
+      "change_percent": 0.0,
+      "high": 3389.0,
+      "low": 3342.0
     },
     "6758.T": {
       "name": "ソニーグループ",
-      "price": 4200.0,
-      "change": 28.0,
-      "change_percent": 0.67,
-      "high": 4200.0,
-      "low": 4120.0
+      "price": 4118.0,
+      "change": -75.0,
+      "change_percent": -1.79,
+      "high": 4203.0,
+      "low": 4098.0
     },
     "8306.T": {
       "name": "三菱UFJフィナンシャルG",
-      "price": 3167.0,
-      "change": -86.0,
-      "change_percent": -2.64,
-      "high": 3235.0,
-      "low": 3167.0
+      "price": 3184.0,
+      "change": 14.0,
+      "change_percent": 0.44,
+      "high": 3234.0,
+      "low": 3159.0
     },
     "7974.T": {
       "name": "任天堂",
-      "price": 8906.0,
-      "change": 518.0,
-      "change_percent": 6.18,
-      "high": 8906.0,
-      "low": 8439.0
+      "price": 9042.0,
+      "change": 160.0,
+      "change_percent": 1.8,
+      "high": 9246.0,
+      "low": 8699.0
     },
     "9984.T": {
       "name": "ソフトバンクG",
-      "price": 3300.0,
-      "change": -66.0,
-      "change_percent": -1.96,
-      "high": 3410.0,
-      "low": 3234.0
+      "price": 3458.0,
+      "change": 172.0,
+      "change_percent": 5.23,
+      "high": 3634.0,
+      "low": 3397.0
     },
     "8035.T": {
       "name": "東京エレクトロン",
-      "price": 8078.0,
-      "change": -700.0,
-      "change_percent": -7.97,
-      "high": 8400.0,
-      "low": 7989.0
+      "price": 8025.0,
+      "change": -59.0,
+      "change_percent": -0.73,
+      "high": 8369.0,
+      "low": 7880.0
     },
     "6857.T": {
       "name": "アドバンテスト",
-      "price": 26760.0,
-      "change": -1310.0,
-      "change_percent": -4.67,
-      "high": 27365.0,
-      "low": 26420.0
+      "price": 27015.0,
+      "change": 375.0,
+      "change_percent": 1.41,
+      "high": 28300.0,
+      "low": 26335.0
     },
     "9983.T": {
       "name": "ファーストリテイリング",
-      "price": 78810.0,
-      "change": 830.0,
-      "change_percent": 1.06,
-      "high": 79260.0,
-      "low": 78000.0
+      "price": 79840.0,
+      "change": 1290.0,
+      "change_percent": 1.64,
+      "high": 80250.0,
+      "low": 78440.0
     },
     "6501.T": {
       "name": "日立製作所",
-      "price": 5562.0,
-      "change": -9.0,
-      "change_percent": -0.16,
-      "high": 5609.0,
-      "low": 5470.0
+      "price": 5593.0,
+      "change": 50.0,
+      "change_percent": 0.9,
+      "high": 5602.0,
+      "low": 5499.0
     },
     "7011.T": {
       "name": "三菱重工業",
-      "price": 3031.0,
-      "change": 8.0,
-      "change_percent": 0.26,
-      "high": 3043.0,
-      "low": 2970.0
+      "price": 3071.0,
+      "change": 47.0,
+      "change_percent": 1.55,
+      "high": 3112.0,
+      "low": 3020.0
     },
     "AAPL": {
       "name": "アップル",
-      "price": 348.73,
-      "change": -3.89,
-      "change_percent": -1.1,
-      "high": 353.84,
+      "price": 352.27,
+      "change": -0.35,
+      "change_percent": -0.1,
+      "high": 353.85,
       "low": 348.14
     },
     "NVDA": {
       "name": "エヌビディア",
-      "price": 130.94,
-      "change": 1.18,
-      "change_percent": 0.91,
-      "high": 134.37,
-      "low": 129.71
+      "price": 132.82,
+      "change": 3.06,
+      "change_percent": 2.36,
+      "high": 134.39,
+      "low": 128.76
     },
     "MSFT": {
       "name": "マイクロソフト",
-      "price": 454.61,
-      "change": -15.74,
-      "change_percent": -3.35,
+      "price": 457.89,
+      "change": -12.46,
+      "change_percent": -2.65,
       "high": 470.88,
-      "low": 454.12
+      "low": 453.55
     },
     "AMZN": {
       "name": "アマゾン",
-      "price": 255.28,
-      "change": -2.86,
-      "change_percent": -1.11,
+      "price": 257.55,
+      "change": -0.59,
+      "change_percent": -0.23,
       "high": 260.8,
-      "low": 254.84
+      "low": 254.09
     },
     "TSLA": {
       "name": "テスラ",
-      "price": 351.9,
-      "change": -9.26,
-      "change_percent": -2.56,
+      "price": 349.02,
+      "change": -12.14,
+      "change_percent": -3.36,
       "high": 361.2,
-      "low": 350.95
+      "low": 348.17
     }
   }
 }
