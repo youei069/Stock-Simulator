@@ -1,125 +1,125 @@
 {
-  "updated_at": "2026-12-11 02:29:35",
+  "updated_at": "2026-12-11 18:37:45",
   "stocks": {
     "7203.T": {
       "name": "トヨタ自動車",
-      "price": 3373.0,
-      "change": -8.0,
-      "change_percent": -0.24,
-      "high": 3387.0,
+      "price": 3365.0,
+      "change": -16.0,
+      "change_percent": -0.47,
+      "high": 3389.0,
       "low": 3330.0
     },
     "6758.T": {
       "name": "ソニーグループ",
-      "price": 4098.0,
-      "change": -3.0,
-      "change_percent": -0.07,
+      "price": 4091.0,
+      "change": -10.0,
+      "change_percent": -0.24,
       "high": 4138.0,
       "low": 4066.0
     },
     "8306.T": {
       "name": "三菱UFJフィナンシャルG",
-      "price": 3055.0,
-      "change": -136.0,
-      "change_percent": -4.26,
+      "price": 3059.0,
+      "change": -132.0,
+      "change_percent": -4.14,
       "high": 3136.0,
       "low": 3045.0
     },
     "7974.T": {
       "name": "任天堂",
-      "price": 8799.0,
-      "change": -217.0,
-      "change_percent": -2.41,
+      "price": 8763.0,
+      "change": -253.0,
+      "change_percent": -2.81,
       "high": 8957.0,
       "low": 8721.0
     },
     "9984.T": {
       "name": "ソフトバンクG",
-      "price": 3271.0,
-      "change": -202.0,
-      "change_percent": -5.82,
-      "high": 3307.0,
+      "price": 3318.0,
+      "change": -155.0,
+      "change_percent": -4.46,
+      "high": 3331.0,
       "low": 3137.0
     },
     "8035.T": {
       "name": "東京エレクトロン",
-      "price": 7686.0,
-      "change": -373.0,
-      "change_percent": -4.63,
+      "price": 7692.0,
+      "change": -367.0,
+      "change_percent": -4.55,
       "high": 7866.0,
       "low": 7542.0
     },
     "6857.T": {
       "name": "アドバンテスト",
-      "price": 25800.0,
-      "change": -1165.0,
-      "change_percent": -4.32,
+      "price": 25500.0,
+      "change": -1465.0,
+      "change_percent": -5.43,
       "high": 26335.0,
       "low": 25160.0
     },
     "9983.T": {
       "name": "ファーストリテイリング",
-      "price": 76750.0,
-      "change": -3370.0,
-      "change_percent": -4.21,
+      "price": 75270.0,
+      "change": -4850.0,
+      "change_percent": -6.05,
       "high": 78830.0,
-      "low": 76680.0
+      "low": 75270.0
     },
     "6501.T": {
       "name": "日立製作所",
-      "price": 5354.0,
-      "change": -212.0,
-      "change_percent": -3.81,
+      "price": 5306.0,
+      "change": -260.0,
+      "change_percent": -4.67,
       "high": 5435.0,
-      "low": 5334.0
+      "low": 5291.0
     },
     "7011.T": {
       "name": "三菱重工業",
-      "price": 3041.0,
-      "change": -36.0,
-      "change_percent": -1.17,
+      "price": 3017.0,
+      "change": -60.0,
+      "change_percent": -1.95,
       "high": 3081.0,
       "low": 2965.0
     },
     "AAPL": {
       "name": "アップル",
-      "price": 341.43,
-      "change": -8.45,
-      "change_percent": -2.42,
-      "high": 351.78,
-      "low": 340.91
+      "price": 341.11,
+      "change": 0.35,
+      "change_percent": 0.1,
+      "high": 342.35,
+      "low": 338.22
     },
     "NVDA": {
       "name": "エヌビディア",
-      "price": 125.57,
-      "change": -11.33,
-      "change_percent": -8.28,
-      "high": 132.89,
-      "low": 125.08
+      "price": 128.22,
+      "change": 3.52,
+      "change_percent": 2.82,
+      "high": 128.57,
+      "low": 123.88
     },
     "MSFT": {
       "name": "マイクロソフト",
-      "price": 441.6,
-      "change": -17.05,
-      "change_percent": -3.72,
-      "high": 463.36,
-      "low": 440.85
+      "price": 442.1,
+      "change": 2.71,
+      "change_percent": 0.62,
+      "high": 443.25,
+      "low": 435.7
     },
     "AMZN": {
       "name": "アマゾン",
-      "price": 249.89,
-      "change": -8.21,
-      "change_percent": -3.18,
-      "high": 258.53,
-      "low": 249.18
+      "price": 253.16,
+      "change": 4.11,
+      "change_percent": 1.65,
+      "high": 255.9,
+      "low": 250.6
     },
     "TSLA": {
       "name": "テスラ",
-      "price": 347.87,
-      "change": -5.41,
-      "change_percent": -1.53,
-      "high": 362.45,
-      "low": 345.75
+      "price": 348.58,
+      "change": 3.32,
+      "change_percent": 0.96,
+      "high": 352.95,
+      "low": 343.6
     }
   }
 }
