@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-24 21:24:54",
+  "updated_at": "2026-12-25 01:39:33",
   "stocks": {
     "7203.T": {
       "name": "トヨタ自動車",
-      "price": 3551.0,
-      "change": -35.0,
-      "change_percent": -0.98,
-      "high": 3627.0,
-      "low": 3542.0
+      "price": 3561.0,
+      "change": 13.0,
+      "change_percent": 0.37,
+      "high": 3595.0,
+      "low": 3554.0
     },
     "6758.T": {
       "name": "ソニーグループ",
-      "price": 4262.0,
-      "change": 21.0,
-      "change_percent": 0.5,
-      "high": 4291.0,
-      "low": 4256.0
+      "price": 4290.0,
+      "change": 17.0,
+      "change_percent": 0.4,
+      "high": 4316.0,
+      "low": 4264.0
     },
     "8306.T": {
       "name": "三菱UFJフィナンシャルG",
-      "price": 3061.0,
-      "change": 34.0,
-      "change_percent": 1.12,
-      "high": 3068.0,
-      "low": 3040.0
+      "price": 3046.0,
+      "change": -17.0,
+      "change_percent": -0.56,
+      "high": 3057.0,
+      "low": 3027.0
     },
     "7974.T": {
       "name": "任天堂",
-      "price": 9330.0,
-      "change": 121.0,
-      "change_percent": 1.31,
-      "high": 9378.0,
-      "low": 9181.0
+      "price": 9484.0,
+      "change": 154.0,
+      "change_percent": 1.65,
+      "high": 9535.0,
+      "low": 9380.0
     },
     "9984.T": {
       "name": "ソフトバンクG",
-      "price": 4517.0,
-      "change": 78.0,
-      "change_percent": 1.76,
-      "high": 4550.0,
-      "low": 4409.0
+      "price": 4519.0,
+      "change": -8.0,
+      "change_percent": -0.18,
+      "high": 4565.0,
+      "low": 4450.0
     },
     "8035.T": {
       "name": "東京エレクトロン",
-      "price": 8165.0,
-      "change": 105.0,
-      "change_percent": 1.3,
-      "high": 8434.0,
-      "low": 8135.0
+      "price": 8068.0,
+      "change": -140.0,
+      "change_percent": -1.71,
+      "high": 8093.0,
+      "low": 7945.0
     },
     "6857.T": {
       "name": "アドバンテスト",
-      "price": 27225.0,
-      "change": -60.0,
-      "change_percent": -0.22,
-      "high": 28095.0,
-      "low": 27130.0
+      "price": 26925.0,
+      "change": -410.0,
+      "change_percent": -1.5,
+      "high": 27085.0,
+      "low": 26650.0
     },
     "9983.T": {
       "name": "ファーストリテイリング",
-      "price": 76050.0,
-      "change": -420.0,
-      "change_percent": -0.55,
-      "high": 77020.0,
-      "low": 76050.0
+      "price": 76440.0,
+      "change": 210.0,
+      "change_percent": 0.28,
+      "high": 76540.0,
+      "low": 75740.0
     },
     "6501.T": {
       "name": "日立製作所",
-      "price": 5877.0,
-      "change": 94.0,
-      "change_percent": 1.63,
-      "high": 5888.0,
-      "low": 5808.0
+      "price": 5894.0,
+      "change": 15.0,
+      "change_percent": 0.26,
+      "high": 5963.0,
+      "low": 5883.0
     },
     "7011.T": {
       "name": "三菱重工業",
-      "price": 3452.0,
-      "change": -38.0,
-      "change_percent": -1.09,
-      "high": 3535.0,
-      "low": 3422.0
+      "price": 3388.0,
+      "change": -61.0,
+      "change_percent": -1.77,
+      "high": 3475.0,
+      "low": 3380.0
     },
     "AAPL": {
       "name": "アップル",
@@ -102,7 +102,7 @@
       "price": 466.63,
       "change": 5.33,
       "change_percent": 1.16,
-      "high": 466.79,
+      "high": 466.84,
       "low": 462.58
     },
     "AMZN": {
@@ -119,7 +119,7 @@
       "change": -0.4,
       "change_percent": -0.1,
       "high": 399.41,
-      "low": 393.0
+      "low": 393.03
     }
   }
 }
