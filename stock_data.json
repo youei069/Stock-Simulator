@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:33:31",
+  "updated_at": "2027-01-01 09:34:21",
   "stocks": {
     "7203.T": {
       "name": "トヨタ自動車",
@@ -86,7 +86,7 @@
       "price": 337.33,
       "change": -2.57,
       "change_percent": -0.76,
-      "high": 340.22,
+      "high": 340.23,
       "low": 335.1
     },
     "NVDA": {
@@ -103,7 +103,7 @@
       "change": -4.24,
       "change_percent": -0.92,
       "high": 462.6,
-      "low": 452.99
+      "low": 452.97
     },
     "AMZN": {
       "name": "アマゾン",
@@ -111,7 +111,7 @@
       "change": -1.88,
       "change_percent": -0.69,
       "high": 271.97,
-      "low": 267.48
+      "low": 267.47
     },
     "TSLA": {
       "name": "テスラ",
